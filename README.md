@@ -1,26 +1,26 @@
-# 📝 Todo App
+# Todo App
 
 ![React](https://img.shields.io/badge/React-18.2.0-blue.svg)
 ![Vite](https://img.shields.io/badge/Vite-8.0.7-646CFF.svg)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E.svg)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg)
-![Responsive](https://img.shields.io/badge/Responsive-✓-4CAF50.svg)
+![Responsive](https://img.shields.io/badge/Responsive-Yes-4CAF50.svg)
 
-Una aplicación de tareas (Todo) moderna y responsiva construida con React y Vite. Incluye modo claro/oscuro, persistencia de datos y una interfaz intuitiva.
+Una aplicación de tareas moderna y responsiva construida con React y Vite. Incluye modo claro/oscuro, persistencia de datos y una interfaz intuitiva.
 
-## ✨ Características
+## Características
 
-- ➕ **Agregar tareas** - Crea nuevas tareas fácilmente
-- ✅ **Marcar como completadas** - Gestiona el estado de tus tareas
-- ✏️ **Editar tareas** - Modifica tareas existentes
-- 🗑️ **Eliminar tareas** - Borra tareas que ya no necesitas
-- 🔍 **Filtrar tareas** - Ver todas, pendientes o completadas
-- 🌙 **Modo oscuro/claro** - Alterna entre temas con un clic
-- 💾 **Persistencia automática** - Tus tareas y preferencia de tema se guardan
-- 📱 **Diseño responsivo** - Funciona perfecto en móvil y desktop
-- ⚡ **Rápido y ligero** - Construido con Vite para máxima performance
+- Agregar tareas nuevas fácilmente
+- Marcar tareas como completadas
+- Editar tareas existentes
+- Eliminar tareas que ya no necesitas
+- Filtrar tareas por estado (Todas, Pendientes, Completadas)
+- Alternar entre modo claro y oscuro
+- Persistencia automática de tareas y preferencias
+- Diseño completamente responsivo para móvil y desktop
+- Construido con Vite para máxima velocidad
 
-## 🚀 Inicio Rápido
+## Inicio Rápido
 
 ### Prerrequisitos
 
@@ -29,43 +29,40 @@ Una aplicación de tareas (Todo) moderna y responsiva construida con React y Vit
 
 ### Instalación
 
-1. **Clona el repositorio:**
+1. Clona el repositorio:
    ```bash
-   git clone https://github.com/tu-usuario/todo-app.git
+   git clone https://github.com/hmoreirar/todo-app.git
    cd todo-app
    ```
 
-2. **Instala las dependencias:**
+2. Instala las dependencias:
    ```bash
    npm install
    ```
 
-3. **Inicia el servidor de desarrollo:**
+3. Inicia el servidor de desarrollo:
    ```bash
    npm run dev
    ```
 
-4. **Abre tu navegador:**
-   Ve a [http://localhost:5173](http://localhost:5173)
+4. Abre tu navegador en [http://localhost:5173](http://localhost:5173)
 
-## 🛠️ Scripts Disponibles
+## Scripts Disponibles
 
 - `npm run dev` - Inicia el servidor de desarrollo
 - `npm run build` - Construye la aplicación para producción
 - `npm run preview` - Vista previa de la build de producción
 - `npm run lint` - Ejecuta ESLint para verificar el código
 
-## 🏗️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
-- **Frontend Framework:** React 18
-- **Build Tool:** Vite
-- **Styling:** CSS3 con Custom Properties
-- **State Management:** React Hooks (useState, useEffect)
-- **Storage:** localStorage API
-- **Icons:** Unicode Emojis
-- **Linting:** ESLint
+- **React 18** - Librería de frontend
+- **Vite** - Build tool y dev server
+- **CSS3** - Estilos con custom properties
+- **React Hooks** - Estado y efectos
+- **localStorage** - Persistencia de datos
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 todo-app/
@@ -73,10 +70,9 @@ todo-app/
 │   └── vite.svg
 ├── src/
 │   ├── App.jsx          # Componente principal
-│   ├── App.css          # Estilos principales
-│   ├── main.jsx         # Punto de entrada
+│   ├── App.css          # Estilos
+│   ├── main.jsx         # Entrada
 │   └── assets/
-│       └── react.svg
 ├── .github/
 │   └── copilot-instructions.md
 ├── index.html
@@ -86,62 +82,58 @@ todo-app/
 └── README.md
 ```
 
-## 🎨 Características de UI/UX
+## Funcionalidades
 
-- **Interfaz limpia y minimalista**
-- **Animaciones suaves** en las transiciones
-- **Feedback visual** para acciones del usuario
-- **Accesibilidad** con navegación por teclado
-- **Diseño adaptativo** para todos los tamaños de pantalla
+### Modo Claro/Oscuro
 
-## 🔧 Personalización
-
-### Temas
-La aplicación incluye dos temas predefinidos (claro y oscuro) que puedes personalizar modificando las variables CSS en `src/App.css`:
+La aplicación incluye dos temas que se pueden alternar con un botón en la interfaz. Tus preferencias se guardan automáticamente.
 
 ```css
 :root {
   --bg-color: #ffffff;
   --text-color: #333333;
-  /* ... más variables */
 }
 
 [data-theme="dark"] {
   --bg-color: #1a1a1a;
   --text-color: #ffffff;
-  /* ... más variables */
 }
 ```
 
-### Funcionalidades
-Puedes extender la aplicación agregando nuevas características como:
+### Persistencia
+
+Todas las tareas y tu preferencia de tema se guardan en localStorage, por lo que tu información persiste incluso después de cerrar el navegador.
+
+## Extensiones Futuras
+
+Puedes extender esta aplicación con:
 - Categorías de tareas
 - Fechas de vencimiento
-- Prioridades
+- Niveles de prioridad
 - Notificaciones
 - Sincronización con backend
 
-## 🤝 Contribuir
+## Contribuir
 
-¡Las contribuciones son bienvenidas! Para contribuir:
+Las contribuciones son bienvenidas. Para contribuir:
 
 1. Fork el proyecto
-2. Crea tu rama de feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
+2. Crea una rama para tu feature (`git checkout -b feature/NuevaCaracteristica`)
+3. Commit tus cambios (`git commit -m 'Agregar nueva característica'`)
+4. Push a la rama (`git push origin feature/NuevaCaracteristica`)
 5. Abre un Pull Request
 
-## 📄 Licencia
+## Licencia
 
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
+Este proyecto está bajo la Licencia MIT. Ver el archivo [LICENSE](LICENSE) para más detalles.
 
-## 🙋‍♂️ Soporte
+## Soporte
 
-Si tienes alguna pregunta o encuentras un bug, por favor abre un issue en GitHub.
+Si encuentras algún problema o tienes preguntas, abre un issue en GitHub.
 
 ---
 
-**Desarrollado con ❤️ usando React y Vite**
+Desarrollado con React y Vite
 
 Preview the production build:
 ```
